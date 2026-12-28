@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+ok.txt
+errors.txt
+otchet.json
+evidence/
+.DS_Store
